@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AbujaCars — Premium Automotive Dealership</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root { --gold: #c5a065; --dark: #0f1115; --gray: #1a1d23; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--dark); color: #f5f0eb; }
+    h1, h2, h3, .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .text-gold { color: var(--gold); }
+    .bg-gradient-dark { background: linear-gradient(180deg, #0f1115 0%, #1a1d23 100%); }
+  </style>
+</head>
+<body class="bg-gradient-dark min-h-screen">
+  <header class="sticky top-0 z-50 bg-[#0f1115]/80 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#c5a065] to-[#8a6e3e] flex items-center justify-center shadow-lg shadow-[#c5a065]/20 group-hover:shadow-[#c5a065]/40 transition">
+          <i class="fa-solid fa-car-side text-white text-sm"></i>
+        </div>
+        <span class="font-display text-xl tracking-wide text-white">Abuja<span class="text-[#c5a065]">Cars</span></span>
+      </a>
+      <nav class="hidden md:flex gap-8 text-sm font-medium tracking-wide text-white/70">
+        <a href="#models" class="hover:text-[#c5a065] transition">Models</a>
+        <a href="#features" class="hover:text-[#c5a065] transition">Features</a>
+        <a href="#contact" class="hover:text-[#c5a065] transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden bg-gradient-to-b from-[#0f1115] via-[#13151a] to-[#1a1d23]">
+      <div class="absolute inset-0 opacity-20">
+        <svg class="w-full h-full" viewBox="0 0 1440 800" preserveAspectRatio="none">
+          <defs><linearGradient id="mesh" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c5a065"/><stop offset="100%" stop-color="#0f1115" stop-opacity="0"/></linearGradient></defs>
+          <path d="M0 400 Q200 200 400 400 T800 400 T1200 400 T1440 400 L1440 800 L0 800 Z" fill="url(#mesh)"/>
+        </svg>
+      </div>
+      <div class="relative max-w-6xl mx-auto px-6 py-28 md:py-40 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-[#c5a065] text-sm font-semibold tracking-[0.2em] uppercase mb-4">Premium Dealership — Abuja</p>
+          <h1 class="font-display text-5xl md:text-7xl leading-[1.05] mb-6">Drive <span class="italic text-[#c5a065]">Excellence</span></h1>
+          <p class="text-lg text-white/60 leading-relaxed mb-8 max-w-md">Curated luxury vehicles, bespoke financing, and a showroom experience designed for the discerning driver.</p>
+          <div class="flex gap-4">
+            <a href="#models" class="inline-flex items-center gap-2 bg-[#c5a065] text-[#0f1115] px-6 py-3 rounded-full font-semibold hover:bg-[#d4b47e] transition shadow-lg shadow-[#c5a065]/20">Browse Models</a>
+            <a href="#contact" class="inline-flex items-center gap-2 border border-white/10 text-white px-6 py-3 rounded-full hover:bg-white/5 transition">Book Consultation</a>
+          </div>
+        </div>
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c5b33ce6?q=80&w=1600&auto=format&fit=crop" alt="Luxury car" class="rounded-3xl shadow-2xl shadow-black/50 ring-1 ring-white/10 w-full object-cover h-[420px] md:h-[480px]" />
+          <div class="absolute -bottom-6 -left-6 bg-[#1a1d23] border border-white/5 rounded-2xl p-5 shadow-2xl shadow-black/40">
+            <p class="text-xs text-white/40 uppercase tracking-wider">Starting Price</p>
+            <p class="text-2xl font-display text-[#c5a065]">$124,000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="models" class="py-24 px-6 max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="font-display text-4xl md:text-5xl mb-3">Selected <span class="italic text-[#c5a065]">Inventory</span></h2>
+        <p class="text-white/40">Hand-picked vehicles with full provenance.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <article class="bg-[#13151a] rounded-3xl overflow-hidden ring-1 ring-white/5 hover:ring-[#c5a065]/30 transition shadow-xl shadow-black/20">
+          <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b7ad?q=80&w=800&auto=format&fit=crop" alt="Luxury Sedan" class="w-full h-60 object-cover" />
+          <div class="p-6">
+            <h3 class="font-display text-2xl mb-1">Aurum S-Class</h3>
+            <p class="text-xs text-[#c5a065] uppercase tracking-wider mb-3">Luxury Sedan</p>
+            <p class="text-white/50 text-sm mb-4">V8 twin-turbo, handcrafted interior, adaptive air suspension.</p>
+            <a href="#contact" class="text-[#c5a065] text-sm font-semibold hover:text-white transition">Inquire →</a>
+          </div>
+        </article>
+        <article class="bg-[#13151a] rounded-3xl overflow-hidden ring-1 ring-white/5 hover:ring-[#c5a065]/30 transition shadow-xl shadow-black/20">
+          <img src="https://images.unsplash.com/photo-1549399542-7e3f8b7471b2?q=80&w=800&auto=format&fit=crop" alt="Grand Tourer" class="w-full h-60 object-cover" />
+          <div class="p-6">
+            <h3 class="font-display text-2xl mb-1">Vantage GT</h3>
+            <p class="text-xs text-[#c5a065] uppercase tracking-wider mb-3">Grand Tourer</p>
+            <p class="text-white/50 text-sm mb-4">Carbon-composite chassis, 720 hp V12, bespoke leather.</p>
+            <a href="#contact" class="text-[#c5a065] text-sm font-semibold hover:text-white transition">Inquire →</a>
+          </div>
+        </article>
+        <article class="bg-[#13151a] rounded-3xl overflow-hidden ring-1 ring-white/5 hover:ring-[#c5a065]/30 transition shadow-xl shadow-black/20">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=800&auto=format&fit=crop" alt="Luxury SUV" class="w-full h-60 object-cover" />
+          <div class="p-6">
+            <h3 class="font-display text-2xl mb-1">Summit X</h3>
+            <p class="text-xs text-[#c5a065] uppercase tracking-wider mb-3">Luxury SUV</p>
+            <p class="text-white/50 text-sm mb-4">Full-electric range 420 km, panoramic glass roof, massage seats.</p>
+            <a href="#contact" class="text-[#c5a065] text-sm font-semibold hover:text-white transition">Inquire →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="bg-[#13151a]/60 border-y border-white/5">
+      <div class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-3 gap-12">
+        <div>
+          <div class="w-11 h-11 rounded-xl bg-[#c5a065]/10 text-[#c5a065] flex items-center justify-center mb-5">
+            <i class="fa-solid fa-clipboard-check text-lg"></i>
+          </div>
+          <h3 class="font-display text-xl mb-2">Verified Provenance</h3>
+          <p class="text-white/50 text-sm leading-relaxed">Every vehicle includes full service history, original documentation, and independent inspection reports.</p>
+        </div>
+        <div>
+          <div class="w-11 h-11 rounded-xl bg-[#c5a065]/10 text-[#c5a065] flex items-center justify-center mb-5">
+            <i class="fa-solid fa-handshake text-lg"></i>
+          </div>
+          <h3 class="font-display text-xl mb-2">Concierge Financing</h3>
+          <p class="text-white/50 text-sm leading-relaxed">Bespoke leasing and ownership structures tailored to your portfolio, not a bank's standard form.</p>
+        </div>
+        <div>
+          <div class="w-11 h-11 rounded-xl bg-[#c5a065]/10 text-[#c5a065] flex items-center justify-center mb-5">
+            <i class="fa-solid fa-truck-fast text-lg"></i>
+          </div>
+          <h3 class="font-display text-xl mb-2">White-Glove Delivery</h3>
+          <p class="text-white/50 text-sm leading-relaxed">Direct-to-residence delivery with full orientation, digital key setup, and aftercare scheduling.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 max-w-4xl mx-auto text-center">
+      <h2 class="font-display text-4xl md:text-5xl mb-4">Experience <span class="italic text-[#c5a065]">AbujaCars</span></h2>
+      <p class="text-white/40 mb-8">Private showroom appointments available Monday — Saturday.</p>
+      <form onsubmit="event.preventDefault(); this.innerHTML='<p class=\'text-[#c5a065] font-semibold\'>Thank you. Our concierge will contact you shortly.</p>';" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+        <input type="email" required placeholder="your@email.com" class="flex-1 px-5 py-3 rounded-full bg-[#1a1d23] border border-white/10 text-white placeholder:text-white/30 focus:outline-none focus:border-[#c5a065]/50 transition text-sm" />
+        <button type="submit" class="bg-[#c5a065] text-[#0f1115] px-6 py-3 rounded-full font-semibold hover:bg-[#d4b47e] transition text-sm">Request Consultation</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/5 bg-[#0f1115] py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-white/30">© 2026 AbujaCars. All rights reserved.</p>
+      <div class="flex gap-5 text-white/30 text-sm">
+        <a href="#" class="hover:text-[#c5a065] transition" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="hover:text-[#c5a065] transition" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="hover:text-[#c5a065] transition" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
