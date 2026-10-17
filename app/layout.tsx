@@ -5,14 +5,9 @@ import { JsonLD, generateDealerSchema, generateWebsiteSchema } from "@/component
 import { siteMetadata } from "@/lib/metadata";
 import { config } from "@/lib/config";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const montserrat = Montserrat({ subsets: ["latin"], weight: ["400","500","600","700","800"], variable: "--font-montserrat" });
-
-export const metadata = siteMetadata;
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${montserrat.variable}`}>
+    <html lang="en">
       <body className="bg-background text-text-primary font-body antialiased selection:bg-primary/15">
         <JsonLD data={generateWebsiteSchema()} />
         <JsonLD data={generateDealerSchema()} />
