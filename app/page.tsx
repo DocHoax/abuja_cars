@@ -211,7 +211,7 @@ export default function HomePage() {
         <div className="max-w-[1320px] mx-auto text-center">
           <h2 className="font-heading text-[32px] md:text-[42px] font-extrabold text-text-primary uppercase tracking-[-1px] mb-3">Experience <span className="italic normal-case text-primary">AbujaCars</span></h2>
           <p className="text-[15px] text-text-muted mb-8">Private showroom appointments available Monday — Saturday.</p>
-          <form onSubmit={(e) => { e.preventDefault(); const btn = e.currentTarget.querySelector('button') as HTMLButtonElement; btn.innerText = 'Thank You — We Will Contact You Shortly'; btn.disabled = true; btn.classList.add('bg-success'); btn.classList.remove('bg-primary'); }} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+          <form action="/thank-you" className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
             <input type="email" required placeholder="your@email.com" className="flex-1 px-5 py-3 rounded-[3px] bg-white border border-border text-text-primary placeholder:text-text-muted/50 focus:outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/13 transition text-[14px]" />
             <button type="submit" className="bg-primary text-white px-6 py-3 rounded-[3px] text-[11px] font-heading font-bold uppercase tracking-[0.8px] hover:bg-primary-hover transition shadow-card">Request Consultation</button>
           </form>
