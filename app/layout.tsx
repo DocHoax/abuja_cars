@@ -1,6 +1,5 @@
 import "./globals.css";
 import Link from "next/link";
-import Link from "next/link";
 import StickyMobileCTA from "@/components/StickyMobileCTA";
 import { JsonLD, generateDealerSchema, generateWebsiteSchema } from "@/components/JsonLD";
 import { siteMetadata } from "@/lib/metadata";
