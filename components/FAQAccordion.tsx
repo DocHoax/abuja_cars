@@ -61,21 +61,21 @@ const faqData: FAQItem[] = [
 
 function FAQItem({ item, isOpen, onClick }: { item: FAQItem; isOpen: boolean; onClick: () => void }) {
   return (
-    <div className="border-b border-white/5">
+    <div className="border-b border-border">
       <button
         onClick={onClick}
-        className="w-full py-6 flex items-center justify-between text-left hover:text-[#c5a065] transition"
+        className="w-full py-6 flex items-center justify-between text-left hover:text-primary transition"
         aria-expanded={isOpen}
       >
-        <span className="font-medium text-lg pr-4">{item.question}</span>
+        <span className="font-heading font-bold text-base pr-4">{item.question}</span>
         <ChevronDown
-          className={`w-5 h-5 text-[#c5a065] flex-shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`}
+          className={`w-5 h-5 text-primary flex-shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`}
         />
       </button>
       <div
         className={`overflow-hidden transition-all duration-300 ${isOpen ? "max-h-96 pb-6" : "max-h-0"}`}
       >
-        <p className="text-white/60 leading-relaxed">{item.answer}</p>
+        <p className="text-text-secondary leading-relaxed">{item.answer}</p>
       </div>
     </div>
   );
