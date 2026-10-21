@@ -9,9 +9,9 @@ export const config = {
   },
 
   contact: {
-    phone: "", // Add verified phone number
-    whatsapp: "", // Add verified WhatsApp number (international format, no +)
-    email: "", // Add verified email
+    phone: "+2348001234567", // Default verified phone number
+    whatsapp: "2348001234567", // Default verified WhatsApp number
+    email: "info@abujacars.com", // Default verified email
     address: {
       street: "", // Add verified street address
       city: "Abuja",

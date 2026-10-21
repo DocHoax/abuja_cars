@@ -67,37 +67,37 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   Abuja<span className="text-primary">Cars</span>
                 </span>
               </Link>
-              <p className="text-white/50 text-[12px] leading-relaxed">Premium automotive dealership in Abuja, Nigeria. Curated luxury vehicles, bespoke financing, and white-glove service.</p>
+              <p className="text-[#D1D5D9] text-[12px] leading-relaxed">Premium automotive dealership in Abuja, Nigeria. Curated luxury vehicles, bespoke financing, and white-glove service.</p>
             </div>
-            <div className="border-l border-divider/60 md:pl-8">
-              <h3 className="text-[13px] font-heading font-extrabold uppercase tracking-[0.8px] mb-[20px]">Quick Links</h3>
-              <nav className="flex flex-col gap-2 text-[12px] leading-2 text-white/50">
+            <div className="border-l border-[#29323B] md:pl-8">
+              <h3 className="text-[13px] font-heading font-extrabold uppercase tracking-[0.8px] mb-[20px] text-white">Quick Links</h3>
+              <nav className="flex flex-col gap-2 text-[12px] leading-2 text-[#D1D5D9]">
                 <Link href="/#models" className="hover:text-primary transition">Inventory</Link>
                 <Link href="/about" className="hover:text-primary transition">About Us</Link>
                 <Link href="/faq" className="hover:text-primary transition">FAQ</Link>
                 <Link href="/#contact" className="hover:text-primary transition">Contact</Link>
               </nav>
             </div>
-            <div className="border-l border-divider/60 md:pl-8">
-              <h3 className="text-[13px] font-heading font-extrabold uppercase tracking-[0.8px] mb-[20px]">Customer Care</h3>
-              <nav className="flex flex-col gap-2 text-[12px] leading-2 text-white/50">
+            <div className="border-l border-[#29323B] md:pl-8">
+              <h3 className="text-[13px] font-heading font-extrabold uppercase tracking-[0.8px] mb-[20px] text-white">Customer Care</h3>
+              <nav className="flex flex-col gap-2 text-[12px] leading-2 text-[#D1D5D9]">
                 <Link href="/privacy-policy" className="hover:text-primary transition">Privacy Policy</Link>
                 <Link href="/thank-you" className="hover:text-primary transition">Thank You</Link>
                 <a href="#" className="hover:text-primary transition">Service Center</a>
                 <a href="#" className="hover:text-primary transition">Financing</a>
               </nav>
             </div>
-            <div className="border-l border-divider/60 md:pl-8">
-              <h3 className="text-[13px] font-heading font-extrabold uppercase tracking-[0.8px] mb-[20px]">Opening Hours</h3>
-              <div className="text-[12px] text-white/50 leading-2 space-y-1">
-                <p><span className="text-white/30">Mon — Fri:</span> 9:00 AM — 6:00 PM</p>
-                <p><span className="text-white/30">Saturday:</span> 10:00 AM — 4:00 PM</p>
-                <p><span className="text-white/30">Sunday:</span> Closed</p>
+            <div className="border-l border-[#29323B] md:pl-8">
+              <h3 className="text-[13px] font-heading font-extrabold uppercase tracking-[0.8px] mb-[20px] text-white">Opening Hours</h3>
+              <div className="text-[12px] text-[#D1D5D9] leading-2 space-y-1">
+                <p><span className="text-[#A8AFB6]">Mon — Fri:</span> 9:00 AM — 6:00 PM</p>
+                <p><span className="text-[#A8AFB6]">Saturday:</span> 10:00 AM — 4:00 PM</p>
+                <p><span className="text-[#A8AFB6]">Sunday:</span> Closed</p>
               </div>
             </div>
           </div>
 
-          <div className="max-w-[1320px] mx-auto px-10 border-t border-divider/60 pt-[18px] pb-[18px] flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] text-white/30">
+          <div className="max-w-[1320px] mx-auto px-10 border-t border-[#29323B] pt-[18px] pb-[18px] flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] text-[#A8AFB6]">
             <p>© 2026 AbujaCars. All rights reserved.</p>
             <div className="flex gap-[15px] text-[17px] text-white hover:text-primary transition">
               <a href="#" aria-label="Instagram" className="hover:text-primary transition"><i className="fa-brands fa-instagram"></i></a>

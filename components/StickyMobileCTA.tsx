@@ -18,7 +18,7 @@ export default function StickyMobileCTA() {
             className="flex-1 flex items-center justify-center gap-2 py-4 text-white hover:bg-white/5 transition"
             aria-label="Call AbujaCars"
           >
-            <Phone className="w-5 h-5 text-[#c5a065]" />
+            <Phone className="w-5 h-5 text-primary" />
             <span className="font-medium text-sm">Call</span>
           </a>
         )}

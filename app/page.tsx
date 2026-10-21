@@ -143,28 +143,28 @@ export default function HomePage() {
               <i className="fa-solid fa-shield-halved text-[43px] stroke-[2]"></i>
             </div>
             <h3 className="text-[13px] font-heading font-extrabold text-white uppercase tracking-[0.8px]">Quality You Can Trust</h3>
-            <p className="text-[12px] text-[#D1D4D8] leading-[1.6]">Every vehicle includes full service history, original documentation, and independent inspection reports.</p>
+            <p className="text-[12px] text-[#D1D5D9] leading-[1.6]">Every vehicle includes full service history, original documentation, and independent inspection reports.</p>
           </div>
-          <div className="flex flex-col items-start gap-4 md:border-l md:border-divider/40 md:pl-[30px]">
+          <div className="flex flex-col items-start gap-4 md:border-l md:border-[#29323B] md:pl-[30px]">
             <div className="w-[43px] h-[43px] text-primary flex items-center justify-center">
               <i className="fa-solid fa-percent text-[43px] stroke-[2]"></i>
             </div>
             <h3 className="text-[13px] font-heading font-extrabold text-white uppercase tracking-[0.8px]">Best Price Guarantee</h3>
-            <p className="text-[12px] text-[#D1D4D8] leading-[1.6]">Transparent pricing with no hidden fees. We match verified market rates for comparable vehicles.</p>
+            <p className="text-[12px] text-[#D1D5D9] leading-[1.6]">Transparent pricing with no hidden fees. We match verified market rates for comparable vehicles.</p>
           </div>
-          <div className="flex flex-col items-start gap-4 md:border-l md:border-divider/40 md:pl-[30px]">
+          <div className="flex flex-col items-start gap-4 md:border-l md:border-[#29323B] md:pl-[30px]">
             <div className="w-[43px] h-[43px] text-primary flex items-center justify-center">
               <i className="fa-solid fa-hand-holding-dollar text-[43px] stroke-[2]"></i>
             </div>
             <h3 className="text-[13px] font-heading font-extrabold text-white uppercase tracking-[0.8px]">Flexible Financing</h3>
-            <p className="text-[12px] text-[#D1D4D8] leading-[1.6]">Bespoke leasing and ownership structures tailored to your portfolio, not a bank's standard form.</p>
+            <p className="text-[12px] text-[#D1D5D9] leading-[1.6]">Bespoke leasing and ownership structures tailored to your portfolio, not a bank's standard form.</p>
           </div>
-          <div className="flex flex-col items-start gap-4 md:border-l md:border-divider/40 md:pl-[30px]">
+          <div className="flex flex-col items-start gap-4 md:border-l md:border-[#29323B] md:pl-[30px]">
             <div className="w-[43px] h-[43px] text-primary flex items-center justify-center">
               <i className="fa-solid fa-headset text-[43px] stroke-[2]"></i>
             </div>
             <h3 className="text-[13px] font-heading font-extrabold text-white uppercase tracking-[0.8px]">Expert Support</h3>
-            <p className="text-[12px] text-[#D1D4D8] leading-[1.6]">Dedicated concierge service from first inquiry through delivery and beyond.</p>
+            <p className="text-[12px] text-[#D1D5D9] leading-[1.6]">Dedicated concierge service from first inquiry through delivery and beyond.</p>
           </div>
         </div>
       </section>
@@ -190,8 +190,8 @@ export default function HomePage() {
           <div className="relative p-10 z-10 flex flex-col justify-center h-full max-w-[480px]">
             <p className="text-[12px] font-heading font-extrabold text-primary uppercase tracking-[0.8px] mb-2">Trade-In</p>
             <h2 className="font-heading text-[28px] font-extrabold text-white uppercase tracking-[-1px] mb-3">Upgrade Your Ride</h2>
-            <p className="text-[13px] text-[#D1D4D8] mb-5">Get an instant appraisal and apply your vehicle's value directly toward your new purchase. No obligation, no pressure.</p>
-            <a href="#contact" className="inline-flex items-center border border-white/20 text-white px-6 py-3 rounded-[3px] text-[11px] font-heading font-bold uppercase tracking-[0.8px] hover:bg-white hover:text-text-primary transition w-fit">Get Appraisal</a>
+            <p className="text-[13px] text-[#D1D5D9] mb-5">Get an instant appraisal and apply your vehicle's value directly toward your new purchase. No obligation, no pressure.</p>
+            <a href="#contact" className="inline-flex items-center border border-white text-white px-6 py-3 rounded-[3px] text-[11px] font-heading font-bold uppercase tracking-[0.8px] hover:bg-white hover:text-text-primary transition w-fit">Get Appraisal</a>
           </div>
         </div>
       </section>
