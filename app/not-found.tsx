@@ -16,7 +16,7 @@ export default function NotFound() {
             The road you&apos;re looking for doesn&apos;t exist, but your perfect car might be just around the corner.
           </p>
         </div>
-
+        
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
           <Link
             href="/"
